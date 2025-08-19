@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s 
+
+scrape_configs:
+  - job_name: 'nodejs-app'
+    static_configs:
+      - targets: ['prometheus-node-backend:3000']
+        labels:
+          group: 'backend'
